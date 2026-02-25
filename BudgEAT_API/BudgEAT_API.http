@@ -1,0 +1,6 @@
+@BudgEAT_API_HostAddress = http://localhost:5251
+
+GET {{BudgEAT_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
